@@ -38,7 +38,7 @@ group :development do
 end
 
 group :test do
-  gem "shoulda-matchers", "~> 6.5"
+  gem "shoulda-matchers", "~> 7.0"
 end
 
 group :production do 
